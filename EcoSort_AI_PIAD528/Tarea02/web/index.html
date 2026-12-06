@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EcoSort AI | Clasificador de residuos</title><link rel="stylesheet" href="styles.css">
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+</head><body><main class="container">
+<header><p class="eyebrow">SENATI · PIAD-528</p><h1>EcoSort AI</h1><p>Clasificación inteligente de residuos</p></header>
+<section class="panel"><h2>1. Cargar una imagen</h2><p>Selecciona una foto de papel, plástico o cartón. Para habilitar la predicción, coloca el modelo exportado de Teachable Machine en <code>modelo/</code>.</p>
+<input id="imageInput" type="file" accept="image/*"><div class="preview"><img id="preview" alt="Vista previa del residuo"></div>
+<button id="predictBtn" disabled>Clasificar residuo</button><p id="status" role="status">Modelo no cargado. Consulta README para agregar model.json y metadata.json.</p>
+</section><section class="panel"><h2>2. Resultado</h2><div id="result" class="result">Esperando una imagen…</div><div class="meter"><div id="meterFill"></div></div><p id="confidence"></p></section>
+<footer>Proyecto académico. La predicción depende de las imágenes usadas para entrenar el modelo.</footer></main><script src="app.js"></script></body></html>
